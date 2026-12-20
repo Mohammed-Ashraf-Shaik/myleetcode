@@ -27,6 +27,7 @@ A curated repository of algorithmic problem solutions and data structures practi
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0142-linked-list-cycle-ii) |
@@ -122,6 +123,7 @@ A curated repository of algorithmic problem solutions and data structures practi
 | [0015-3sum](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0051-n-queens) |
+| [0075-sort-colors](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -182,6 +184,7 @@ A curated repository of algorithmic problem solutions and data structures practi
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0169-majority-element) |
 | [0658-find-k-closest-elements](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0658-find-k-closest-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -352,4 +355,12 @@ A curated repository of algorithmic problem solutions and data structures practi
 |  |
 | ------- |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
