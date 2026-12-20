@@ -23,6 +23,7 @@ A curated repository of algorithmic problem solutions and data structures practi
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0061-rotate-list) |
@@ -118,6 +119,7 @@ A curated repository of algorithmic problem solutions and data structures practi
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0051-n-queens) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -179,6 +181,7 @@ A curated repository of algorithmic problem solutions and data structures practi
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0169-majority-element) |
 | [0658-find-k-closest-elements](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0658-find-k-closest-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/2089-find-target-indices-after-sorting-array) |
