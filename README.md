@@ -35,6 +35,7 @@ A curated repository of algorithmic problem solutions and data structures practi
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0283-move-zeroes) |
 | [0647-palindromic-substrings](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0647-palindromic-substrings) |
 | [0658-find-k-closest-elements](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0658-find-k-closest-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0876-middle-of-the-linked-list) |
@@ -130,6 +131,7 @@ A curated repository of algorithmic problem solutions and data structures practi
 | [0169-majority-element](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0283-move-zeroes](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/Mohammed-Ashraf-Shaik/myleetcode/tree/master/0503-next-greater-element-ii) |
